@@ -37,6 +37,7 @@
     <link rel="stylesheet" href="assets/css/cmln-style.css">
 
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- <link rel="preload" href="assets/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="assets/css/revolution/navigation.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -197,34 +198,33 @@
         </div>
 
 
-            <!-- Para margen de cintillo -->
+           <!-- Para margen de cintillo -->
         <!-- <div class="container-fluid banner_principal_temp c-banner-black-friday"> -->
+        <!-- HERO MAQUETADO -->
+
         <div class="container-fluid banner_principal_temp">
-            <div class="row">
-                <div class="col-12" style="padding: 0px;">
-                    <a href="javascript:click_section('formulario')">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-ar-banner-principal-dkt.png" alt="" class="img-fluid d-none d-sm-block" style="width: 100%;">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-ar-banner-principal-mob.png" alt="" class="img-fluid d-block d-sm-none" style="width: 100%;">
-                    </a>
-
+            <section class="hero-biz">
+                <a href="javascript:click_section('formulario')" class="d-block d-md-none"><img class="hero-biz__img-mob" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/banner_mob.png" alt="Curso de Inglés Conversacional Business: hasta el nice to meet you todo bien, ¿pero después? Seguí la charla en inglés. Networking, reuniones y más. Profesor en vivo, 100% online" width="850" height="1227"></a>
+                <div class="hero-biz__content">
+                    <h2 class="visually-hidden">Curso de Inglés Conversacional Business</h2>
+                    <img class="hero-biz__titulo" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img-conver.png" alt="Curso de Inglés Conversacional Business">
+                    <p class="hero-biz__frase">
+                        Hasta el
+                        <span class="nice">“nice to meet you”</span>
+                        <span class="todo">todo bien. <img class="like" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/like.png" alt=""></span>
+                    </p>
+                    <img class="hero-biz__pero" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/pero%20despues.png" alt="¿Pero después?">
+                    <span class="hero-biz__charla">Seguí la charla en <span class="ingles">inglés</span></span>
+                    <img class="hero-biz__network" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/networkin.png" alt="Networking, reuniones y más. Profesor en vivo, 100% online">
                 </div>
+            </section>
+
+            <div class="hero-bar">
+                <p>Lográ fluidez en <span class="verde">inglés para el trabajo</span> <em>y hacé que tu experiencia se escuche.</em></p>
+                <a class="hero-bar__btn" href="javascript:click_section('formulario')">RESERVÁ TU LUGAR <svg aria-hidden="true" viewBox="0 0 24 24" width="1.2em" height="1.2em"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9m-4-4 4 4-4 4" fill="none" stroke="#f0384f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
         </div>
-
-
-<div class="banner d-flex align-items-center">
-  <div class="container-fluid text-center">
-        <div class="row">
-            <div class="col-12" style="padding: 0px;">
-                <a href="javascript:click_section('formulario')">
-                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-bar-dkt.png" alt="" class="img-fluid d-none d-sm-block" style="width: 100%;">
-                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-bar-mov.png" alt="" class="img-fluid d-block d-sm-none" style="width: 100%;">
-                </a>
-
-            </div>
-        </div>
-  </div>
-</div>
+        <!-- END HERO MAQUETADO -->
 
 
         <div id="header_page" class="container-fluid header">
@@ -301,8 +301,12 @@
             <div class="row">
                 <div class="col-12">
                     <ul>
-                        <li><a href="javascript:click_section('esteVerano')" class="i_menu menu_2 ">Curso</a>                        </li>
-                        <li><a href="javascript:click_section('idiomas')" class="i_menu menu_3 ">Idiomas</a></li>                        
+                       
+                        <li><a href="javascript:click_section('promos')" class="i_menu menu_3 ">Promoción</a></li>
+                        <li><a href="javascript:click_section('esteVerano')" class="i_menu menu_2 ">Curso</a>
+                        </li>
+                        <li><a href="javascript:click_section('idiomas')" class="i_menu menu_3 ">Idiomas</a></li>
+                        
                         <li><a href="javascript:click_section('metodo')" class="i_menu menu_5 ">Método</a></li>
                         <li><a href="javascript:click_section('formulario')" class="i_menu menu_9 azul">Registrarme</a>
                         </li>
@@ -313,40 +317,38 @@
     </div>
     <!-- END MENU -->
 
+    <!-- BUSINESS ENGLISH -->
 
-
-    
-
-    <!--  BLOQUE DE INICIO -->
-
-    <section id="inicio" class="esteVerano">
-    <div class="container-fluid">
-    <div class="row">
-
-            <div class="col-12 fade-in" style="padding: 0px;" data-delay="300" data-duration="500">
-                <picture>
-                    <source srcset="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-elige-desktop.png" type="image/png">
-                    <img class="img-fluid d-none d-sm-block" data-src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-elige-desktop.png" loading="lazy" style="    width: 100%;">
-                </picture>
-                <picture>
-                    <source srcset="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-elige-movil.png" type="image/png">
-                    <img class="img-fluid d-block d-sm-none" data-src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-elige-movil.png" loading="lazy" style="    width: 100%;">
-                </picture>
+    <section id="business" class="biz-sec">
+        <div class="container">
+            <h2 class="biz-sec__titulo">
+                <span class="l1">En <strong>Berlitz</strong>, este verano</span>
+                <span class="l2">se practica el Business English</span>
+            </h2>
+            <div class="row align-items-center justify-content-center g-4 g-lg-5">
+                <div class="col-12 col-md-5 biz-sec__img-col">
+                    <img class="biz-sec__img" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/Videollamada.png" alt="Alumno practicando inglés en una videollamada grupal" loading="lazy" width="966" height="852">
+                </div>
+                <div class="col-12 col-md-7 col-lg-6">
+                    <p class="biz-sec__lead">
+                        <em>¿Reunión, presentación o charla después del saludo?</em> Practicá cómo <strong>responder, preguntar</strong> y <strong>seguir la conversación.</strong>
+                    </p>
+                    <p class="biz-sec__txt">
+                        En cada encuentro trabajás <strong>situaciones reales</strong> del inglés laboral, en <strong>grupos reducidos,</strong> para ganar fluidez y confianza al hablar.
+                    </p>
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/datos-mob.png">
+                        <img class="biz-sec__dates" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/dates.png" alt="Inicio: 2 de febrero. Duración: 1 mes. 24 lecciones de 30 minutos, 2 veces por semana. 100% online, grupo reducido, desde nivel A2.3" loading="lazy">
+                    </picture>
+                </div>
             </div>
-      
-
-      
-
-    </div>
-  </div>
+        </div>
     </section>
-
-
-
+    <!-- END BUSINESS ENGLISH -->
 
 <!-- FIN DE BLOQUE DE INCIO -->
 
-    <!-- FORM -->
+<!-- FORM -->
     <div class="container-fluid formulario">
 
 
@@ -354,9 +356,9 @@
             <div class="row">
                 <div class="ncol-12 txt fade-in text-center">
                     <h3>
-                        <span>¿List@ para conectarte con estos idiomas fascinantes?</span>
+                        <span>¿Querés que tu inglés crezca junto con tu carrera?</span>
                     </h3>
-                    <p class="completa">Desplegá, elegì el tuyo y dejanos tus datos para brindarte todos los detalles.</p>
+                    <p class="completa">Dejanos tus datos y un asesor te contactará con todos los detalles de este curso de inglés para profesionales.</p>
 
                 </div>
                 
@@ -471,326 +473,66 @@
 
 
 
-    <!-- ===== CARTILLAS DESKTOP  ===== -->
 
-    <div class="seccion_cartillas idiomas d-none d-md-block">
-        <div class="container mt-4">
-            <div class="row g-3">
+    <!-- ===== QUÉ VAS A PRACTICAR (SEMANAS) ===== -->
 
-                <!-- CARTILLA 1 -->
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/ciudad1.png" class="card-img-top" alt="Ciudad">
+    <section class="practica idiomas">
+        <div class="practica__box">
+            <div class="practica__top">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img_arriba_mob.png">
+                    <img class="cover" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img_arriba.png" alt="" loading="lazy">
+                </picture>
+                <img class="practica__flag" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-USA-1.png" alt="Inglés">
+            </div>
 
-                        <div class="card-body">
-                            <div class="icon">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-USA.png" alt="">
-                            </div>
+            <div class="practica__head">
+                <h2>¿Qué vas a practicar?</h2>
+                <p><strong>Inglés para negocios:</strong> conversaciones reales que tenes que ensayar antes de que pasen:</p>
+            </div>
 
-                            <h4 class="fw-bold text-primary">Inglés:</h4>
-                            <p><strong>Ya no es un plus, es una necesidad real para todos los argentinos</strong></p>
-                            <br>
+            <ul class="practica__track" id="practicaTrack">
+                <li class="practica__card"><img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/semana1.png" alt="Semana 1: Speak Up in Meetings. Pasá de espectador a protagonista: opiná, preguntá y hacete escuchar en reuniones en inglés. Ideal para: tecnología, finanzas, servicios y multinacionales" loading="lazy"></li>
+                <li class="practica__card"><img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/semana2.png" alt="Semana 2: Small Talk & Business Networking. Conversá con naturalidad con clientes, proveedores y colegas del exterior. Ideal para: quienes tratan con clientes, proveedores o colegas internacionales" loading="lazy"></li>
+                <li class="practica__card"><img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/semana3.png" alt="Semana 3: Present with Confidence. Presentá resultados, proyectos y propuestas ante equipos internacionales con claridad y seguridad. Ideal para: líderes, gerentes, comerciales y profesionales que presentan" loading="lazy"></li>
+                <li class="practica__card"><img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/semana4.png" alt="Semana 4: Think Fast, Speak Naturally. Entrená fluidez, improvisación y confianza. Ideal para: quienes entienden inglés y quieren responder con soltura" loading="lazy"></li>
+                <li class="practica__card"><img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/semana5.png" alt="Semana 5: AI & the Future of Work. Debatí en inglés cómo la inteligencia artificial cambia el trabajo. Ideal para: tecnología, consultoría y servicios" loading="lazy"></li>
+            </ul>
+            <div class="practica__dots" id="practicaDots" aria-hidden="true"></div>
 
-                            <ul class="list-unstyled">
-                                <li>💻 Es el idioma de la <strong>tecnología, startups y empleos remotos.</strong></li>
-                                <li>🏢 Imprescindible para roles en <strong>empresas internacionales instaladas en el país.</strong></li>
-                                <li>💰 Da acceso a <strong>mejores salarios.</strong></li>
-                                <li>🌍 Clave para viajar, capacitarse y acceder a <strong>contenido global.</strong></li>
-                            </ul>
-                            <br><br>
-
-                            <h5 class="fw-bold text-primary mt-4">
-                                CONECTATE CON EL INGLÉS,<br>
-                                CONECTATE CON EL MUNDO
-                            </h5>
-
-                            <a href="javascript:click_section('formulario')" class="btn">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                            </a>
-
-                        </div>
-                    </div>
-                </div>
-                <!-- FIN CARTILLA 1 -->
-
-                <!-- CARTILLA 2 -->
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-card-brazil-bg.png" class="card-img-top" alt="Ciudad">
-
-                        <div class="card-body">
-                            <div class="icon">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-brazil.png" alt="">
-                            </div>
-
-                            <h4 class="fw-bold text-primary">Portugués:</h4>
-                            <p><strong>Un idioma muy influyente en Argentina</strong></p>
-
-
-                            <p class="parrafo">El idioma de nuestro vecino directo, socio comercial y gran destino turístico, hablar portugués fluido:</p>
-
-                            <ul class="list-unstyled">
-                                <li>🤝 <strong>Facilita trabajar con empresas brasileñas,</strong> proveedores o clientes.</li>
-                                <li>📦 <strong>Eleva oportunidades</strong> en comercio exterior, logística y turismo.</li>
-                                <li>📍 Es <strong>imprescindible</strong> para conseguir empleo en <strong>zonas fronterizas o empresas con operación regional.</strong></li>
-                                <li> 🌍 ¡Te permite <strong>disfrutar más los viajes a Brasil!</strong> 🏖️, destino favorito del verano.</li>
-                            </ul>
-
-                            <h5 class="fw-bold text-primary mt-4">
-                                CONECTATE CON EL PORTUGUÉS <br>Y AMPLIÁ TUS OPORTUNIDADES LABORALES
-                            </h5>
-
-                            <a href="javascript:click_section('formulario')" class="btn">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                            </a>
-
-                        </div>
-                    </div>
-                </div>
-                <!-- FIN CARTILLA 2 -->
-
-                <!-- CARTILLA 3 -->
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-card-italia-bg.png" class="card-img-top" alt="Ciudad">
-
-                        <div class="card-body">
-                            <div class="icon">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-italiano.png" alt="">
-                            </div>
-
-                            <h4 class="fw-bold text-primary">Italiano:</h4>
-                            <p><strong>¡Entre 25-30 de argentinos tienen al menos un antepasado italiano!</strong></p>
-
-                            <ul class="list-unstyled">
-                                <li>🌍 Aprender italiano es <strong>reconectar con parte de nuestra identidad.</strong> ❤️</li>
-                                <li>📜 <strong>Facilita</strong> obtener la ciudadanía <strong>italiana.</strong></li>
-                                <li>✈️ Es <strong>clave</strong> para viajar, estudiar o trabajar en <strong>Europa.</strong> </li>
-                                <li>🎨 Es un idioma <strong>muy valorado</strong> en turismo, gastronomía, diseño y arquitectura. 🍕🏛️</li>
-                            </ul>
-
-                            <h5 class="fw-bold text-primary mt-4">
-                                CONECTATE CON EL ITALIANO, <br>
-                                CON TUS RAÍCES Y ELEVÁ TU <br>
-                                PERFIL PROFESIONAL
-                            </h5>
-
-                            <a href="javascript:click_section('formulario')" class="btn">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                            </a>
-
-                        </div>
-                    </div>
-                </div>
-                <!-- FIN CARTILLA 3 -->
-
-                <!-- CARTILLA 4 -->
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-card-francia-bg.png" class="card-img-top" alt="Ciudad">
-
-                        <div class="card-body">
-                            <div class="icon">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-frances.png" alt="">
-                            </div>
-
-                            <h4 class="fw-bold text-primary">Francés:</h4>
-                            <p><strong>Cultura, becas y movilidad académica, un idioma muy influyente en Argentina</strong></p>
-
-                            <p class="parrafo">
-                                Argentina tiene vínculos históricos y culturales fuertes con Francia, pero ¿por qué es importante hablarlo? 
-                            </p>
-
-                            <ul class="list-unstyled">
-                                <li>🎓 <strong>Acceso a becas</strong> y programas de estudio en <strong>Francia, Bélgica y Canadá.</strong> 🌍</li>
-                                <li>🎨 Es <strong>clave</strong> para áreas como relaciones internacionales, arte, filosofía, moda y gastronomía. 🥐👗</li>
-                                <li>🌟 Es un <strong>gran diferencial</strong> para perfiles profesionales <strong>creativos o académicos.</strong> 💡</li>
-                            </ul>
-
-                            <h5 class="fw-bold text-primary mt-4">
-                                CONECTATE CON EL FRANCÉS, <br> Y VIVÍ EXPERIENCIAS ÚNICAS
-                            </h5>
-
-                            <a href="javascript:click_section('formulario')" class="btn">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                            </a>
-
-                        </div>
-                    </div>
-                </div>
-                <!-- FIN CARTILLA 4 -->
-
-                
-
+            <div class="practica__cta">
+                <h3>CONECTATE CON EL INGLÉS, <br class="d-md-none">CONECTATE CON EL MUNDO</h3>
+                <a class="hero-bar__btn" href="javascript:click_section('formulario')">RESERVÁ TU LUGAR <svg aria-hidden="true" viewBox="0 0 24 24" width="1.2em" height="1.2em"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9m-4-4 4 4-4 4" fill="none" stroke="#f0384f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
         </div>
-    </div>
-
-
-<!-- ===== CARTILLAS MOBILE ===== -->
-<div id="cartillasCarousel" class="seccion_cartillas idiomasMob carousel slide d-md-none py-4" data-bs-ride="carousel">
-    <div class="carousel-inner">
-
-        <!-- SLIDE 1 -->
-        <div class="carousel-item active">
-            <div class="px-3">
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/ciudad1.png" class="card-img-top" alt="Ciudad">
-
-                        <div class="card-body">
-                            <div class="icon">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-USA.png" alt="">
-                            </div>
-
-                            <h4 class="fw-bold text-primary">Inglés:</h4>
-                            <p><strong>Ya no es un plus, es una necesidad real para todos los argentinos</strong></p>
-                            
-
-                            <ul class="list-unstyled">
-                                <li>💻 Es el idioma de la <strong>tecnología, startups y empleos remotos.</strong></li>
-                                <li>🏢 Imprescindible para roles en <strong>empresas internacionales instaladas en el país.</strong></li>
-                                <li>💰 Da acceso a <strong>mejores salarios.</strong></li>
-                                <li>🌍 Clave para viajar, capacitarse y acceder a <strong>contenido global.</strong></li>
-                            </ul>
-                            
-
-                            <h5 class="fw-bold text-primary mt-4">
-                                CONECTATE CON EL INGLÉS,<br>
-                                CONECTATE CON EL MUNDO
-                            </h5>
-
-                            <a href="javascript:click_section('formulario')" class="btn">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                            </a>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SLIDE 2 -->
-        <div class="carousel-item">
-            <div class="px-3">
-                <div class="card h-100 shadow-sm border-0">
-                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-card-brazil-bg.png" class="card-img-top" alt="Ciudad">
-
-                    <div class="card-body">
-                        <div class="icon">
-                            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-brazil.png" alt="">
-                        </div>
-
-                        <h4 class="fw-bold text-primary">Portugués:</h4>
-                        <p><strong>Un idioma muy influyente en Argentina</strong></p>
-
-
-                        <p class="parrafo">El idioma de nuestro vecino directo, socio comercial y gran destino turístico, hablar portugués fluido:</p>
-
-                        <ul class="list-unstyled">
-                            <li>🤝 <strong>Facilita trabajar con empresas brasileñas,</strong> proveedores o clientes.</li>
-                            <li>📦 <strong>Eleva oportunidades</strong> en comercio exterior, logística y turismo.</li>
-                            <li>📍 Es <strong>imprescindible</strong> para conseguir empleo en <strong>zonas fronterizas o empresas con operación regional.</strong></li>
-                            <li> 🇧🇷 ¡Te permite <strong>disfrutar más los viajes a Brasil!</strong> 🏖️, destino favorito del verano.</li>
-                        </ul>
-
-                        <h5 class="fw-bold text-primary mt-4">
-                            CONECTATE CON EL PORTUGUÉS <br>Y AMPLÍA TUS OPORTUNIDADES LABORALES
-                        </h5>
-
-                        <a href="#" class="btn">
-                            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                        </a>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SLIDE 3 -->
-        <div class="carousel-item">
-            <div class="px-3">
-                <div class="card h-100 shadow-sm border-0">
-                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-card-italia-bg.png" class="card-img-top" alt="Ciudad">
-
-                    <div class="card-body">
-                        <div class="icon">
-                            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-italiano.png" alt="">
-                        </div>
-
-                        <h4 class="fw-bold text-primary">Italiano:</h4>
-                        <p><strong>¡Entre 25-30 de argentinos tienen al menos un antepasado italiano!</strong></p>
-
-                        <ul class="list-unstyled">
-                            <li>🌍 Aprender italiano es <strong>reconectar con parte de nuestra identidad.</strong> ❤️</li>
-                            <li>📜 <strong>Facilita</strong> obtener la ciudadanía <strong>italiana.</strong></li>
-                            <li>✈️ Es <strong>clave</strong> para viajar, estudiar o trabajar en <strong>Europa.</strong> </li>
-                            <li>🎨 Es un idioma <strong>muy valorado</strong> en turismo, gastronomía, diseño y arquitectura. 🍕🏛️</li>
-                        </ul>
-
-                        <h5 class="fw-bold text-primary mt-4">
-                            CONECTATE CON EL ITALIANO, <br>
-                            CON TUS RAÍCES Y ELEVÁ TU <br>
-                            PERFIL PROFESIONAL
-                        </h5>
-
-                        <a href="#" class="btn">
-                            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                        </a>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SLIDE 4 -->
-        <div class="carousel-item">
-            <div class="px-3">
-                <div class="card h-100 shadow-sm border-0">
-                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-card-francia-bg.png" class="card-img-top" alt="Ciudad">
-
-                        <div class="card-body">
-                            <div class="icon">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/icon-frances.png" alt="">
-                            </div>
-
-                            <h4 class="fw-bold text-primary">Francés:</h4>
-                            <p><strong>Cultura, becas y movilidad académica, un idioma muy influyente en Argentina</strong></p>
-
-                            <p class="parrafo">
-                                Argentina tiene vínculos históricos y culturales fuertes con Francia, pero ¿por qué es importante hablarlo? 
-                            </p>
-
-                            <ul class="list-unstyled">
-                                <li>🎓 <strong>Acceso a becas</strong> y programas de estudio en <strong>Francia, Bélgica y Canadá.</strong> 🌍</li>
-                                <li>🎨 Es <strong>clave</strong> para áreas como relaciones internacionales, arte, filosofía, moda y gastronomía. 🥐👗</li>
-                                <li>🌟 Es un <strong>gran diferencial</strong> para perfiles profesionales <strong>creativos o académicos.</strong> 💡</li>
-                            </ul>
-
-                            <h5 class="fw-bold text-primary mt-4">
-                                CONECTATE CON EL FRANCÉS, <br> Y VIVÍ EXPERIENCIAS ÚNICAS
-                            </h5>
-
-                            <a href="javascript:click_section('formulario')" class="btn">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/conversacion-btn_mas_info.png" alt="">
-                            </a>
-
-                        </div>
-                    </div>
-            </div>
-        </div>
-
-    </div>
-
-    <!-- Controles -->
-    <button class="carousel-control-prev" type="button" data-bs-target="#cartillasCarousel" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon"></span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#cartillasCarousel" data-bs-slide="next">
-        <span class="carousel-control-next-icon"></span>
-    </button>
-
-</div>
+    </section>
+    <script>
+        (function () {
+            var track = document.getElementById('practicaTrack');
+            var dotsBox = document.getElementById('practicaDots');
+            if (!track || !dotsBox) return;
+            var cards = track.querySelectorAll('.practica__card');
+            cards.forEach(function (card, i) {
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.tabIndex = -1;
+                b.addEventListener('click', function () {
+                    track.scrollTo({ left: card.offsetLeft - 24, behavior: 'smooth' });
+                });
+                dotsBox.appendChild(b);
+            });
+            var dots = dotsBox.querySelectorAll('button');
+            function update() {
+                var step = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : 1;
+                var idx = Math.round(track.scrollLeft / step);
+                if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 4) idx = cards.length - 1;
+                dots.forEach(function (d, i) { d.classList.toggle('active', i === idx); });
+            }
+            track.addEventListener('scroll', update, { passive: true });
+            update();
+        })();
+    </script>
+    <!-- ===== FIN QUÉ VAS A PRACTICAR ===== -->
 
 
 
@@ -842,7 +584,7 @@
 
 
     <!-- PREMIO -->
-    <div class="container-fluid premios">
+   <!--  <div class="container-fluid premios">
         
         <div class="row">
             <div class="col-12" style="padding: 0px;">
@@ -854,7 +596,7 @@
             </div>
         </div>
         
-    </div>
+    </div> -->
     <!-- END PREMIO -->
 
             </div>
@@ -887,7 +629,7 @@
                                 <div class="accordion-body">
                                     <br>
                                     <p>
-                                        *Aplican condiciones y restricciones. Promoción válida hasta el: <span id="fecha-limite">--/--/----</span>.
+                                        *Aplican condiciones y restricciones. Cuotas sin intereses sujetas a las condiciones del banco y tipo de tarjeta del cliente. Precio promocional válida hasta el: <span id="fecha-limite">--/--/----</span> . Modalidad presencial sujeta a disponibilidad.
                                     </p>
 
 
@@ -912,7 +654,7 @@
 
     <div class="container-fluid footer">
         <div class="container text-center">
-            <p>© <span id="anio-actual">2026</span> Berlitz Corporation</p>
+            <p>© <span id="anio-actual">2026</span> Berlitz Corporation</p> Berlitz Corporation</p>
         </div>
     </div>
     <!--end footer -->
